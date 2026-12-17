@@ -1,0 +1,2 @@
+# PushEmailService
+Repo for SchoolBundle
